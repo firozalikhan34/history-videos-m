@@ -1,0 +1,31 @@
+{
+  "name": "Example scene layout — replace with your own story",
+  "scenes": [
+    {
+      "id": "scene-1",
+      "title": "Opening atmosphere",
+      "text": "Paste the first spoken narration line here.",
+      "start": 0,
+      "end": 7.2,
+      "environment": "station",
+      "mood": "fog",
+      "motion": "push",
+      "overlay": "",
+      "showOverlay": false,
+      "effect": "wind"
+    },
+    {
+      "id": "scene-2",
+      "title": "An approaching train",
+      "text": "Paste the next spoken line here.",
+      "start": 7.2,
+      "end": 14.9,
+      "environment": "train",
+      "mood": "lightning",
+      "motion": "drift",
+      "overlay": "",
+      "showOverlay": false,
+      "effect": "train"
+    }
+  ]
+}
