@@ -1,4 +1,4 @@
-name: Horror Studio JavaScript checks
+name: Horror Studio quality checks
 on:
   push:
     paths:
@@ -6,29 +6,36 @@ on:
       - '.github/workflows/horror-studio-check.yml'
   workflow_dispatch:
 jobs:
-  syntax:
+  syntax-and-scenes:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Check JS syntax
+      - name: Check JavaScript syntax
         run: |
           node --check studio/src/engine.js
+          node --check studio/src/cinema.js
           node --check studio/src/sound.js
           node --check studio/src/simple.js
-      - name: Validate all scenes
+      - name: Check all 70 scene intervals
         run: |
           node --input-type=module - <<'JS'
           import fs from 'node:fs';
           const p=JSON.parse(fs.readFileSync('studio/stories/pachmarhi-last-bus.json','utf8'));
           if(p.scenes.length!==70)throw Error('Expected 70 scenes');
-          let prev=0;
+          let last=0;
           for(const [i,s] of p.scenes.entries()){
-            if(s.start!==prev||s.end<=s.start)throw Error('Invalid timing scene '+(i+1));
-            prev=s.end;
+            if(s.start!==last||s.end<=s.start)throw Error('Timing error scene '+(i+1));
+            last=s.end;
           }
-          if(prev!==389)throw Error('Expected 389 seconds');
-          console.log('70 scenes, 389 seconds validated');
+          if(last!==389)throw Error('Total duration should be 389 sec');
+          console.log('All 70 scenes valid, total 389 sec');
           JS
+      - name: Install Chromium smoke-test dependency
+        run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium
+      - name: Run actual browser smoke test
+        run: node studio/tests/smoke.mjs
