@@ -1,3 +1,4 @@
+import {cinematicOverlay} from './cinema.js';
 import {render,sceneAt} from './engine.js';
 import {SoundEngine} from './sound.js';
 const $=id=>document.getElementById(id),cv=$('preview'),ctx=cv.getContext('2d',{alpha:false}),sound=new SoundEngine();
@@ -6,7 +7,7 @@ function msg(s){$('status').textContent=s}
 function total(){return Math.max(story.scenes.at(-1)?.end||0,sound.totalDuration())}
 function format(t){t=Math.floor(Math.max(0,t));return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')}
 function active(){return sceneAt(story.scenes,time)}
-function update(){ctx.clearRect(0,0,1920,1080);render(ctx,story.scenes[active()],time);$('clock').textContent=format(time)+' / '+format(total());$('seek').max=total()||1;$('seek').value=Math.min(time,total());document.querySelectorAll('#sceneStrip button').forEach((b,i)=>b.classList.toggle('active',i===active()))}
+function update(){ctx.clearRect(0,0,1920,1080);render(ctx,story.scenes[active()],time);cinematicOverlay(ctx,story.scenes[active()],time);$('clock').textContent=format(time)+' / '+format(total());$('seek').max=total()||1;$('seek').value=Math.min(time,total());document.querySelectorAll('#sceneStrip button').forEach((b,i)=>b.classList.toggle('active',i===active()))}
 function buildScenes(){$('storyTitle').textContent=story.name;$('sceneCount').textContent=story.scenes.length+' scenes';$('sceneStrip').innerHTML='';story.scenes.forEach((s,i)=>{let b=document.createElement('button');let name=document.createElement('span');name.textContent=(i+1)+'. '+s.title;let sub=document.createElement('small');sub.textContent=format(s.start)+' – '+format(s.end);b.append(name,sub);b.onclick=()=>seek(s.start);$('sceneStrip').append(b)});update()}
 function stop(){playing=false;sound.stop();cancelAnimationFrame(raf)}
 function seek(t){time=Math.min(Math.max(0,t),total());if(playing)sound.start(time,story.scenes,$('soundEnabled').checked);update()}
