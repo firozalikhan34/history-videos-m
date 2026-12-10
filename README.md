@@ -1,7 +1,2 @@
-# Horror Animation Studio — clean baseline
-
-The old historical-animation app and the previous `studio/` horror animation prototype have been removed intentionally.
-
-This is a clean starting point for a new, original 2D horror animation studio. No functional new animation engine is claimed yet.
-
-Previous code is recoverable from Git history at commit `0c7878a4ddbfe5f4b767e882725d4eb9a967005f`.
+# Horror Studio
+50-second fictional Pachmarhi story. 10 scenes, 1080x1920 Canvas, procedural articulated characters and layered backgrounds. No paid API. Open via GitHub Pages or any static HTTP server. Upload optional narration, preview, seek, export in browser-supported MP4 or WebM. Export takes 50 seconds in foreground. This is a first functional prototype, not reference-quality hand-drawn artwork. No generated artwork, automatic script conversion, or sound library yet.
