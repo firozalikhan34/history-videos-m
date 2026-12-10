@@ -22,7 +22,11 @@ export class SoundEngine{
  case 'wind':this.noisy(2,.2,310);break;
  case 'train':this.tone(92,1.6,.32,'sawtooth',.7);this.noisy(.65,.18,260);break;
  case 'sting':this.tone(920,.8,.36,'sawtooth',.24);this.tone(102,.95,.22,'triangle',.5);break;
+ case 'horn':this.tone(218,2.25,.27,'sawtooth',.98);this.tone(281,2.15,.21,'triangle',1.01);break;
+ case 'cry':this.tone(380,1.15,.12,'sine',.7);this.tone(520,.7,.09,'triangle',.57);break;
+ case 'whisper':this.noisy(1.2,.18,1950);break;
+ case 'busdoor':this.tone(145,.85,.19,'sawtooth',.42);this.noisy(.32,.15,850);break;
  default:this.noisy(.5,.16,500)
  }}
- tick(scenes,time){const scene=scenes.find(s=>time>=s.start&&time<s.end);if(!scene)return;if(scene.id!==this.sceneKey){this.sceneKey=scene.id;this.effect(scene.effect)}}
+ tick(scenes,time){const scene=scenes.find(s=>time>=s.start&&time<s.end);if(!scene)return;if(scene.id!==this.sceneKey){this.sceneKey=scene.id;const n=Number((scene.id||'').match(/\d+$/)?.[0]||0);const special={24:'cry',28:'whisper',41:'whisper',52:'busdoor',55:'busdoor',57:'cry',70:'horn'};this.effect(special[n]||scene.effect)}}
 }
