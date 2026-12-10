@@ -17,6 +17,7 @@ jobs:
         run: |
           node --check studio/src/engine.js
           node --check studio/src/cinema.js
+          node --check studio/src/illustrated.js
           node --check studio/src/sound.js
           node --check studio/src/simple.js
       - name: Check all 70 scene intervals
