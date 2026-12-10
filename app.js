@@ -1,17 +1,19 @@
-import {Sound} from './sound.js?v=4';
-import {draw,brand,outro} from './engine.js?v=4';
+import {Sound} from './sound.js?v=5';
+import {draw,brand,outro} from './engine.js?v=5';
+
+
 const story=[["पचमढ़ी की सुनसान सड़क","रात के बारह बजे पचमढ़ी के जंगल में सन्नाटा था।"],["बस का इंतजार","राहुल आखिरी बस का इंतजार कर रहा था।"],["धुंध में बस","तभी धुंध से एक पुरानी बस निकली।"],["बस में प्रवेश","राहुल ने दरवाजा खुलते ही बस में कदम रखा।"],["खाली सीटें","अंदर सारी सीटें खाली थीं।"],["रहस्यमयी महिला","पीछे से आवाज आई, तुम्हें यहाँ नहीं आना चाहिए था।"],["राहुल का डर","राहुल ने डरकर पीछे देखा।"],["अंधेरा","महिला का चेहरा बदल गया और बत्तियाँ बुझ गईं।"],["सुबह की तलाश","सुबह पुलिस को जंगल में राहुल का बैग मिला।"],["आखिरी बस","वह बस बीस साल पहले खाई में गिर चुकी थी।"]];
-story.push(["Channel signature",""]);const DURATION=55;
+story.push(["Channel signature",""]);const DURATION=story.length*5;
 const $=id=>document.getElementById(id),canvas=$('screen'),ctx=canvas.getContext('2d'),audio=new Audio();
 let t=0,playing=false,last=0,recording=false,recorder,chunks=[],audioContext,source,destination,mix,voiceGain,sfx;
 async function initAudio(){if(!audioContext){audioContext=new AudioContext();mix=audioContext.createGain();mix.gain.value=.8;destination=audioContext.createMediaStreamDestination();mix.connect(destination);mix.connect(audioContext.destination);source=audioContext.createMediaElementSource(audio);voiceGain=audioContext.createGain();source.connect(voiceGain).connect(mix);sfx=new Sound(audioContext,mix)}await audioContext.resume();levels()}
 function levels(){if(sfx){sfx.volume(+$('sfx').value);voiceGain.gain.value=+$('voice').value}}
 $('sfx').oninput=levels;$('voice').oninput=levels;
-function render(){let i=Math.min(10,Math.floor(t/5));ctx.setTransform(1,0,0,1,0,0);if(i===10){outro(ctx,t)}else{draw(ctx,i,t-i*5,t);brand(ctx,t)}if(i!==10&&$('captions').checked){ctx.save();ctx.fillStyle='rgba(0,0,0,.78)';ctx.fillRect(0,1700,1080,220);ctx.fillStyle='#fff';ctx.textAlign='center';ctx.font='bold 45px sans-serif';let words=story[i][1].split(' '),line='',y=1770;for(let w of words){if(ctx.measureText(line+w).width>960){ctx.fillText(line,540,y);y+=60;line=''}line+=w+' '}ctx.fillText(line,540,y);ctx.restore()}$('seek').value=t;$('clock').textContent=t.toFixed(1)+' / 55 s';[...$('scenes').children].forEach((b,n)=>b.classList.toggle('active',n===i))}
+function render(){t=Number.isFinite(t)?Math.max(0,Math.min(DURATION,t)):0;let i=Math.max(0,Math.min(story.length-1,Math.floor(t/5)));ctx.setTransform(1,0,0,1,0,0);if(i===10){outro(ctx,t)}else{draw(ctx,i,t-i*5,t);brand(ctx,t)}if(i!==10&&$('captions').checked){ctx.save();ctx.fillStyle='rgba(0,0,0,.78)';ctx.fillRect(0,1700,1080,220);ctx.fillStyle='#fff';ctx.textAlign='center';ctx.font='bold 45px sans-serif';let words=String(story[i]?.[1]??'').split(' '),line='',y=1770;for(let w of words){if(ctx.measureText(line+w).width>960){ctx.fillText(line,540,y);y+=60;line=''}line+=w+' '}ctx.fillText(line,540,y);ctx.restore()}$('seek').value=t;$('clock').textContent=t.toFixed(1)+' / 55 s';[...$('scenes').children].forEach((b,n)=>b.classList.toggle('active',n===i))}
 let generation=0;
 function stop(){generation++;playing=false;$('play').textContent='Play';audio.pause();sfx?.stop();if(recording&&recorder?.state==='recording')recorder.stop()}
-function tick(now){try{if(playing){t=Math.min(DURATION,t+Math.max(0,now-last)/1000);render();if(t>=DURATION)stop()}}catch(e){stop();$('status').textContent='Render error: '+e.message;console.error(e)}finally{last=now}}setInterval(()=>tick(performance.now()),33);
-function seek(v){t=v;if(audio.src&&Number.isFinite(audio.duration))audio.currentTime=Math.min(v,audio.duration);if(playing&&audioContext?.state==='running'){try{sfx?.start(t)}catch(e){$('status').textContent='Effects unavailable: '+e.message}}render()}
+function tick(now){try{if(playing){t=Math.min(DURATION,t+(Number.isFinite(now-last)?Math.max(0,now-last):0)/1000);render();if(t>=DURATION)stop()}}catch(e){stop();$('status').textContent='Render error: '+e.message;console.error(e)}finally{last=now}}setInterval(()=>tick(performance.now()),33);
+function seek(v){t=Number.isFinite(v)?Math.max(0,Math.min(DURATION,v)):0;if(audio.src&&Number.isFinite(audio.duration))audio.currentTime=Math.min(v,audio.duration);if(playing&&audioContext?.state==='running'){try{sfx?.start(t)}catch(e){$('status').textContent='Effects unavailable: '+e.message}}render()}
 $('play').onclick=()=>{if(recording)return;if(playing){stop();return}if(t>=DURATION)seek(0);playing=true;last=performance.now();$('play').textContent='Pause';$('status').textContent='Playing';const token=++generation;initAudio().then(()=>{if(playing&&token===generation&&!recording){sfx.start(t);if(audio.src){audio.currentTime=Math.min(t,Number.isFinite(audio.duration)?audio.duration:t);audio.play().catch(e=>{$('status').textContent='Narration unavailable: '+e.message})}}}).catch(e=>{$('status').textContent='Playing without effects: '+e.message;console.error(e)})};
 $('seek').oninput=e=>{if(!recording)seek(+e.target.value)};
 $('captions').onchange=render;
