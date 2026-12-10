@@ -16,7 +16,15 @@
       "motion": "push",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-01",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-02",
@@ -29,7 +37,15 @@
       "motion": "pan",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-02",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-03",
@@ -42,7 +58,15 @@
       "motion": "drift",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-03",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-04",
@@ -55,7 +79,15 @@
       "motion": "still",
       "effect": "footsteps",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-04",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-05",
@@ -68,7 +100,15 @@
       "motion": "push",
       "effect": "footsteps",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-05",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-06",
@@ -81,7 +121,15 @@
       "motion": "pan",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-06",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-07",
@@ -94,7 +142,15 @@
       "motion": "drift",
       "effect": "creak",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-07",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-08",
@@ -107,7 +163,15 @@
       "motion": "still",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-08",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-09",
@@ -120,7 +184,15 @@
       "motion": "push",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-09",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-10",
@@ -133,7 +205,15 @@
       "motion": "pan",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-10",
+        "characters": [
+          "rahul",
+          "tea"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-11",
@@ -146,7 +226,15 @@
       "motion": "drift",
       "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-11",
+        "characters": [
+          "rahul",
+          "conductor"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-12",
@@ -157,9 +245,17 @@
       "environment": "road",
       "mood": "fog",
       "motion": "still",
-      "effect": "wind",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-12",
+        "characters": [
+          "rahul",
+          "conductor"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-13",
@@ -172,7 +268,15 @@
       "motion": "push",
       "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-13",
+        "characters": [
+          "rahul",
+          "conductor"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-14",
@@ -185,7 +289,15 @@
       "motion": "pan",
       "effect": "footsteps",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-14",
+        "characters": [
+          "rahul",
+          "conductor"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-15",
@@ -198,7 +310,15 @@
       "motion": "drift",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-15",
+        "characters": [
+          "rahul",
+          "conductor"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-16",
@@ -211,7 +331,15 @@
       "motion": "still",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-16",
+        "characters": [
+          "rahul",
+          "conductor"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-17",
@@ -219,12 +347,21 @@
       "text": "बस में कदम रखते ही मुझे अजीब सी ठंड महसूस हुई।",
       "start": 90,
       "end": 95,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "push",
-      "effect": "wind",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-17",
+        "characters": [
+          "rahul",
+          "conductor",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-18",
@@ -232,12 +369,21 @@
       "text": "अंदर कुछ यात्री बैठे थे, लेकिन कोई किसी से बात नहीं कर रहा था।",
       "start": 95,
       "end": 101,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "pan",
-      "effect": "wind",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-18",
+        "characters": [
+          "rahul",
+          "conductor",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-19",
@@ -245,12 +391,21 @@
       "text": "मैं खिड़की के पास एक खाली सीट पर बैठ गया।",
       "start": 101,
       "end": 106,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "drift",
-      "effect": "wind",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-19",
+        "characters": [
+          "rahul",
+          "conductor",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-20",
@@ -258,12 +413,21 @@
       "text": "कंडक्टर ने मुझे टिकट दिया और बिना पैसे लिए आगे बढ़ गया।",
       "start": 106,
       "end": 112,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "still",
-      "effect": "creak",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-20",
+        "characters": [
+          "rahul",
+          "conductor",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-21",
@@ -274,9 +438,16 @@
       "environment": "forest",
       "mood": "fog",
       "motion": "push",
-      "effect": "wind",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-21",
+        "characters": [
+          "rahul"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-22",
@@ -289,7 +460,14 @@
       "motion": "pan",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-22",
+        "characters": [
+          "rahul"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-23",
@@ -302,7 +480,14 @@
       "motion": "drift",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-23",
+        "characters": [
+          "rahul"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-24",
@@ -310,12 +495,21 @@
       "text": "तभी पीछे से किसी बच्ची के रोने की आवाज आई।",
       "start": 129,
       "end": 134,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "still",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-24",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-25",
@@ -323,12 +517,21 @@
       "text": "मैंने मुड़कर देखा। लाल स्वेटर पहने एक छोटी बच्ची अकेली बैठी थी।",
       "start": 134,
       "end": 140,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "push",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-25",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-26",
@@ -336,12 +539,21 @@
       "text": "वह लगातार बस की पिछली खिड़की की तरफ देख रही थी।",
       "start": 140,
       "end": 145,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "pan",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-26",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-27",
@@ -349,12 +561,21 @@
       "text": "मैंने पूछा, क्या हुआ बेटा? तुम्हारे मम्मी-पापा कहाँ हैं?",
       "start": 145,
       "end": 151,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "drift",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-27",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-28",
@@ -362,12 +583,21 @@
       "text": "बच्ची ने मेरी तरफ देखकर कहा, अंकल, आपको इस बस में नहीं आना चाहिए था।",
       "start": 151,
       "end": 157,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "still",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-28",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-29",
@@ -375,12 +605,21 @@
       "text": "उसकी बात सुनकर मेरे पूरे शरीर में सिहरन दौड़ गई।",
       "start": 157,
       "end": 162,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "push",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-29",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-30",
@@ -388,12 +627,21 @@
       "text": "तभी बस की अंदरूनी लाइट कुछ पल के लिए बुझ गई।",
       "start": 162,
       "end": 167,
-      "environment": "train",
+      "environment": "bus",
       "mood": "lightning",
       "motion": "pan",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-30",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-31",
@@ -401,12 +649,21 @@
       "text": "लाइट वापस आई, तो मैंने देखा कि सभी यात्री मेरी तरफ देख रहे थे।",
       "start": 167,
       "end": 173,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "drift",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-31",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-32",
@@ -414,12 +671,21 @@
       "text": "उनके चेहरे सफेद थे और आँखों में कोई भाव नहीं था।",
       "start": 173,
       "end": 178,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "still",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-32",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-33",
@@ -427,12 +693,21 @@
       "text": "मैंने घबराकर कंडक्टर से पूछा, पिपरिया पहुँचने में कितना समय लगेगा?",
       "start": 178,
       "end": 184,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "push",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-33",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-34",
@@ -440,12 +715,21 @@
       "text": "उसने मुस्कुराकर कहा, बस वही पुराना मोड़ बाकी है।",
       "start": 184,
       "end": 189,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "pan",
       "effect": "creak",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-34",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-35",
@@ -453,12 +737,21 @@
       "text": "मैंने फिर मोबाइल देखा। घड़ी अब भी दस बजकर सत्रह मिनट दिखा रही थी।",
       "start": 189,
       "end": 195,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "drift",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-35",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-36",
@@ -466,12 +759,21 @@
       "text": "जबकि हमें सफर करते हुए लगभग एक घंटा हो चुका था।",
       "start": 195,
       "end": 200,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "still",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-36",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-37",
@@ -479,12 +781,21 @@
       "text": "अचानक मेरी नजर कंडक्टर के दिए हुए टिकट पर पड़ी।",
       "start": 200,
       "end": 206,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "push",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-37",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-38",
@@ -492,12 +803,21 @@
       "text": "टिकट पर तारीख लिखी थी, सत्रह दिसंबर, उन्नीस सौ अट्ठानवे।",
       "start": 206,
       "end": 211,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "pan",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-38",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-39",
@@ -505,12 +825,21 @@
       "text": "मेरे हाथ काँपने लगे। आखिर मैं किस बस में बैठ गया था?",
       "start": 211,
       "end": 217,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "drift",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-39",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-40",
@@ -518,12 +847,21 @@
       "text": "तभी बच्ची मेरे पास आई और मेरा हाथ पकड़ लिया।",
       "start": 217,
       "end": 222,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "still",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-40",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-41",
@@ -531,12 +869,21 @@
       "text": "उसने फुसफुसाकर कहा, अंकल, आगे वाले मोड़ से पहले आपको उतरना होगा।",
       "start": 222,
       "end": 228,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "push",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-41",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-42",
@@ -544,12 +891,21 @@
       "text": "मैंने पूछा, क्यों? आखिर उस मोड़ पर क्या है?",
       "start": 228,
       "end": 233,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "pan",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-42",
+        "characters": [
+          "rahul",
+          "girl",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-43",
@@ -562,7 +918,14 @@
       "motion": "drift",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-43",
+        "characters": [
+          "driver"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-44",
@@ -575,7 +938,14 @@
       "motion": "still",
       "effect": "thunder",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-44",
+        "characters": [
+          "driver"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-45",
@@ -588,7 +958,14 @@
       "motion": "push",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-45",
+        "characters": [
+          "driver"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-46",
@@ -596,12 +973,22 @@
       "text": "मैंने डरते हुए पूछा, तो तुम सब कौन हो?",
       "start": 250,
       "end": 255,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "pan",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-46",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-47",
@@ -609,12 +996,22 @@
       "text": "बच्ची बोली, हम हर रात उसी सफर को पूरा करने की कोशिश करते हैं।",
       "start": 255,
       "end": 261,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "drift",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-47",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-48",
@@ -622,12 +1019,22 @@
       "text": "अचानक बस की रफ्तार बढ़ने लगी और इंजन जोर से गरजने लगा।",
       "start": 261,
       "end": 266,
-      "environment": "train",
+      "environment": "bus",
       "mood": "lightning",
       "motion": "still",
       "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-48",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-49",
@@ -635,12 +1042,22 @@
       "text": "मैं ड्राइवर के पास पहुँचा और चिल्लाया, बस रोको! मुझे उतरना है!",
       "start": 266,
       "end": 272,
-      "environment": "train",
-      "mood": "fog",
+      "environment": "bus",
+      "mood": "lightning",
       "motion": "push",
       "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-49",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-50",
@@ -648,12 +1065,22 @@
       "text": "ड्राइवर ने मेरी तरफ गर्दन घुमाई। उसके चेहरे पर गहरे पुराने घाव थे।",
       "start": 272,
       "end": 278,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "pan",
-      "effect": "sting",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-50",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-51",
@@ -661,12 +1088,22 @@
       "text": "ड्राइवर हँसकर बोला, इस बस से कोई बीच रास्ते में नहीं उतरता।",
       "start": 278,
       "end": 283,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "drift",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-51",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-52",
@@ -674,12 +1111,22 @@
       "text": "कंडक्टर ने दरवाजा बंद कर दिया और सारे यात्री अपनी सीटों से उठ गए।",
       "start": 283,
       "end": 289,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "still",
-      "effect": "creak",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-52",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-53",
@@ -687,12 +1134,22 @@
       "text": "मैं पीछे हटने लगा। वे धीरे-धीरे मेरी तरफ बढ़ रहे थे।",
       "start": 289,
       "end": 294,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "push",
-      "effect": "wind",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-53",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-54",
@@ -700,12 +1157,22 @@
       "text": "तभी बच्ची ने मेरा हाथ पकड़ा और मुझे पीछे वाले दरवाजे तक ले गई।",
       "start": 294,
       "end": 300,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "pan",
-      "effect": "footsteps",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-54",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-55",
@@ -713,12 +1180,22 @@
       "text": "उसने किसी तरह दरवाजा खोला। बाहर घना अंधेरा था।",
       "start": 300,
       "end": 305,
-      "environment": "train",
+      "environment": "bus",
       "mood": "fog",
       "motion": "drift",
-      "effect": "creak",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-55",
+        "characters": [
+          "rahul",
+          "girl",
+          "driver",
+          "passengers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-56",
@@ -731,7 +1208,15 @@
       "motion": "still",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-56",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-57",
@@ -744,7 +1229,15 @@
       "motion": "push",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-57",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-58",
@@ -755,9 +1248,17 @@
       "environment": "road",
       "mood": "lightning",
       "motion": "pan",
-      "effect": "thunder",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-58",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-59",
@@ -770,7 +1271,15 @@
       "motion": "drift",
       "effect": "wind",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-59",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-60",
@@ -781,9 +1290,17 @@
       "environment": "road",
       "mood": "fog",
       "motion": "still",
-      "effect": "sting",
+      "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-60",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-61",
@@ -796,7 +1313,15 @@
       "motion": "push",
       "effect": "footsteps",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-61",
+        "characters": [
+          "rahul",
+          "villagers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-62",
@@ -809,7 +1334,15 @@
       "motion": "pan",
       "effect": "none",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-62",
+        "characters": [
+          "rahul",
+          "villagers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-63",
@@ -822,7 +1355,15 @@
       "motion": "drift",
       "effect": "footsteps",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-63",
+        "characters": [
+          "rahul",
+          "villagers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-64",
@@ -835,7 +1376,15 @@
       "motion": "still",
       "effect": "none",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-64",
+        "characters": [
+          "rahul",
+          "villagers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-65",
@@ -848,7 +1397,15 @@
       "motion": "push",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-65",
+        "characters": [
+          "rahul",
+          "villagers"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-66",
@@ -861,7 +1418,15 @@
       "motion": "pan",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-66",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-67",
@@ -874,7 +1439,15 @@
       "motion": "drift",
       "effect": "heartbeat",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-67",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-68",
@@ -887,7 +1460,15 @@
       "motion": "still",
       "effect": "none",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-68",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-69",
@@ -900,7 +1481,15 @@
       "motion": "push",
       "effect": "sting",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-69",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     },
     {
       "id": "scene-70",
@@ -913,7 +1502,15 @@
       "motion": "pan",
       "effect": "train",
       "overlay": "",
-      "showOverlay": false
+      "showOverlay": false,
+      "visual": {
+        "composition": "storyboard-70",
+        "characters": [
+          "rahul",
+          "girl"
+        ],
+        "style": "layered illustrated horror animation"
+      }
     }
   ]
 }
