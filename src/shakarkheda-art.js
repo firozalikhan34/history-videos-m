@@ -28,11 +28,85 @@ function paper(x,y,w,h){rect(x+10,y+12,w,h,'#74583940');rect(x,y,w,h,'#f4e2b5');
 function map(){rect(0,0,W,H,grad(0,0,W,H,'#e8d9b3','#f9edce'));for(let j=0;j<12;j++)line([[0,j*100],[W,j*100]],'#c7b68d55',2);for(let j=0;j<18;j++)line([[j*120,0],[j*120,H]],'#c7b68d55',2);poly([[650,100],[900,75],[1100,180],[1350,230],[1430,400],[1290,480],[1170,690],[1010,980],[850,760],[740,550],[550,440],[420,270]],'#a8b47c');poly([[740,500],[1170,480],[1230,590],[1010,980],[850,760]],'#d9ad65');for(let [x,y,label] of [[850,260,'दिल्ली'],[920,560,'शकरखेड़ा'],[1000,710,'हैदराबाद']]){oval(x,y,12+Math.sin(z*4)*3,12+Math.sin(z*4)*3,'#a53f35');txt(label,x+115,y+10,35)}line([[850,260],[850+70*p,260+300*p]],'#9e4e36',8);txt('दक्कन',1080,840,48);txt('सांकेतिक मानचित्र',240,990,28);}
 function portrait(role,x=960,scale=3.5){person(x,1040,scale,role,false,true);}
 landscape();
-if(['map'].includes(k)){map();return}
-if(['timeline','book','comment','end'].includes(k)){rect(0,0,W,H,grad(0,0,W,H,'#f9e8c2','#d9b27b'));if(k==='timeline'){let years=i===7?['1724','1707']:['1724','1800','1900','1948'];line([[240,540],[1680,540]],'#92613c',8);years.forEach((v,j)=>{let x=240+j*1440/(years.length-1);oval(x,540,20,20,'#a3483b');txt(v,x,460,65)});oval(240+p*1440,540,28,28,'#e5a43c')}else if(k==='book'){paper(340,210,610,650);paper(970,210,610,650);txt('शकरखेड़ा • 1724',960,950,58)}else{txt(k==='comment'?'आपकी राय क्या है?':'इतिहास की अनसुनी कहानियां',960,390,80);rect(660,500,600,120,'#a9463d');txt(k==='comment'?'कमेंट करें':'SUBSCRIBE',960,580,56,'#fff4df');}return}
-if(['court','council','shah','nizam','mubariz','bajirao','portraits','whisper','letter','scribe','bed','keys','duel','question','faces'].includes(k)){hall();let role=k==='shah'?'shah':k==='mubariz'?'mubariz':k==='bajirao'?'bajirao':'nizam';if(['nizam','shah','mubariz','bajirao'].includes(k)){portrait(role,960,3.9);txt({nizam:i===54?'आसफ जाह':'निजाम-उल-मुल्क',shah:'मुहम्मद शाह',mubariz:'मुबारिज खान',bajirao:'पेशवा बाजीराव'}[role],960,130,56)}else if(['duel','question','faces','portraits'].includes(k)){portrait(k==='faces'?'guard':'shah',550,3.1);portrait(k==='duel'?'mubariz':'nizam',1370,3.1);line([[960,170],[960,930]],'#d1a269',6);if(k==='question')txt('आपकी राय?',960,120,58)}else if(k==='bed'){rect(440,650,850,190,'#ad7b53');rect(460,620,810,100,'#f0e0bc');c.save();c.translate(850,680);c.rotate(-Math.PI/2);person(0,0,2.4,'aurangzeb');c.restore();person(1450,990,2,'scribe');}else if(['scribe','letter','keys'].includes(k)){person(600,1000,2.7,k==='scribe'?'scribe':i===35?'mubariz':'nizam',false,true);person(1350,1000,2.4,'guard',false,true);rect(760,730,440,170,'#a8754b');paper(790,570,380,210);if(k==='keys'){oval(960,680,32,32,'#b38a3c');line([[960,700],[1040,760]],'#b38a3c',13)}}else{rect(790,480,340,380,'#c58b50');arch(810,380,300,480,'#a74d42');person(960,900,2.6,[3,19,23,52].includes(i)?'shah':i===31?'mubariz':'nizam',false,true);for(let j=0;j<6;j++)person(180+j*310,1020,1.55,['guard','scribe','civil','mubariz','guard','bajirao'][j],false,j%2===0);if(k==='whisper')person(650,1050,2.2,'scribe',false,true);}return}
-if(['city','palace','fort','departure','welcome','market','village'].includes(k)){if(k==='village'){for(let j=0;j<7;j++){building(90+j*270,790+j%2*40,210,160+j%3*35,j%3);tree(250+j*260,850,.85)}}else city(k==='fort'||k==='departure');if(k==='market'){for(let j=0;j<5;j++){let x=100+j*390;rect(x,760,220,120,'#9e7148');poly([[x-20,760],[x+240,760],[x+210,680],[x+10,680]],['#c86b46','#e1b951','#548c87'][j%3]);for(let a=0;a<7;a++)oval(x+20+a*28,780,12,10,['#e5aa43','#8e9f58'][a%2])}}for(let j=0;j<9;j++)person(100+j*215+Math.sin(z*.6+j)*30,980+j%2*45,.85+j%3*.22,['civil','woman','scribe','guard'][j%4],true);if(k==='departure'||k==='welcome')horse(960+z*35,1040,1.65,'nizam');else if(k==='village') {horse(1450,950,.7,'civil');txt(i===60?'फतेहखेड़ा':'शकरखेड़ा',960,130,58)}return}
-if(['camp','prepare','retreat'].includes(k)){for(let j=0;j<10;j++)tent(110+j*190,760+j%2*80,.7+j%2*.2);for(let j=0;j<8;j++)person(120+j*230,1000,1.1,j%2?'guard':'scribe',true,j%3===0);horse(1450,1000,1.15,'guard');elephant(350,880,.65);return}
-if(['armies','battle','cavalry','ride','soldiers','flags','fallen'].includes(k)){for(let j=0;j<18;j++){let side=j<9?-1:1,x=j<9?90+j*88:1050+(j-9)*90;person(x+(k==='battle'?side*-z*12:0),810+j%3*35,.65+j%3*.12,j<9?'guard':'mubariz',true,true)}for(let j=0;j<4;j++){horse(220+j*190+z*22,1000,1.05,j%2?'guard':'nizam');horse(1150+j*190-z*22,1000,1.05,'mubariz',-1)}if(k==='ride')horse(960+z*20,1050,2,'nizam');else{elephant(920,850,.85);banner(350,820,'#327c67');if(k==='fallen'){c.save();c.translate(1500,1000);c.rotate(1.2*p);banner(0,0,'#b15b45');c.restore()}else banner(1510,820,'#a64c43')}if(k==='battle'||k==='fallen')for(let j=0;j<22;j++)oval((r(j)*W+z*25)%W,850+r(j+50)*170,45+r(j)*60,22,'#d9bb8450');return}
-portrait('nizam');
+
+function desk(x=960,y=850){rect(x-360,y-80,720,80,'#b18455');rect(x-310,y,45,160,'#805a40');rect(x+265,y,45,160,'#805a40')}
+function seal(x,y){oval(x,y,42,42,'#a74738');oval(x,y,32,32,'#c36c4d');line([[x-15,y],[x+15,y]],'#e6ae76',4)}
+function crowd(n,role='civil'){for(let j=0;j<n;j++)person(100+j*172,1000+j%2*45,.75+j%3*.15,j%3===0?'woman':role,true,j%4===0)}
+function flagClose(x,y,col){line([[x,y],[x,y-720]],'#805a38',16);poly([[x,y-720],[x+470,y-690+Math.sin(z*5)*35],[x+410,y-470],[x,y-510]],col)}
+function fieldRows(n,role,dir=1){for(let j=0;j<n;j++){let x=120+(j%9)*205,y=650+Math.floor(j/9)*145;person(x+dir*z*8,y,.48+Math.floor(j/9)*.3,role,true,true,dir)}}
+function inset(label,x,y){rect(x-170,y-42,340,65,'#f6e4bd');txt(label,x,y,32)}
+function garden(){hall();rect(0,730,W,350,'#9bb47b');poly([[850,730],[1070,730],[1350,1080],[570,1080]],'#b4d8d5');for(let j=0;j<6;j++){tree(150+j*320,870,.75);oval(150+j*320,950,85,24,'#648d56')}}
+function scrollClose(label){rect(0,0,W,H,grad(0,0,W,H,'#a57c55','#e0bc87'));paper(370,130,1180,800);txt(label,960,245,58);seal(1300,800)}
+function mapFocus(label,x,y){map();oval(x,y,40+Math.sin(z*3)*12,40+Math.sin(z*3)*12,'#bd573b55');inset(label,350,180)}
+function cannon(x,y,sc){c.save();c.translate(x,y);c.scale(sc,sc);oval(-60,0,55,55,'#805a3c');oval(-60,0,37,37,'#c49a65');for(let j=0;j<8;j++)line([[-60,0],[-60+Math.cos(j*.785)*38,Math.sin(j*.785)*38]],'#805a3c',5);poly([[-110,-70],[140,-120],[150,-75],[-100,-30]],'#586763');oval(145,-98,14,24,'#344744');c.restore()}
+switch(i){
+case 0:city();for(let j=0;j<7;j++)building(j*290,1040,240,220+j%3*45,j%4);break;
+case 1:mapFocus('बरार का छोटा गांव',920,560);break;
+case 2:mapFocus('1724 • मुगल साम्राज्य',850,260);break;
+case 3:hall();person(960,880,2.8,'shah',false,true);for(let j=0;j<4;j++)person(250+j*470,1040,1.6,'guard');break;
+case 4:hall();portrait('shah',1100,4.4);paper(160,620,450,260);break;
+case 5:fieldRows(27,'guard');fieldRows(18,'mubariz',-1);elephant(960,1020,1.1);break;
+case 6:garden();portrait('nizam',1320,4.1);flagClose(320,1000,'#397e69');break;
+case 7:rect(0,0,W,H,'#f2dfb4');oval(960,540,370,370,'#d6b37c');for(let j=0;j<12;j++){let a=j*Math.PI/6;line([[960+Math.cos(a)*300,540+Math.sin(a)*300],[960+Math.cos(a)*340,540+Math.sin(a)*340]],'#89603e',7)}line([[960,540],[960+Math.cos(-z)*270,540+Math.sin(-z)*270]],'#a24a39',15);txt('1724 → 1707',960,1000,65);break;
+case 8:hall();rect(400,640,1050,180,'#a77d53');rect(420,600,1000,100,'#f6e6c9');c.save();c.translate(850,680);c.rotate(-Math.PI/2);person(0,0,2.6,'aurangzeb');c.restore();person(1550,990,2,'scribe');break;
+case 9:hall();for(let j=0;j<4;j++)person(400+j*370,1050,2.6,['scribe','guard','mubariz','civil'][j],false,true,j%2?1:-1);break;
+case 10:rect(0,0,W,H,'#ead6af');for(let j=0;j<4;j++){rect(80+j*465,130,410,770,'#b78a59');rect(100+j*465,150,370,730,'#f5e3bd');person(285+j*465,870,2.9,['aurangzeb','guard','mubariz','shah'][j]);}break;
+case 11:mapFocus('कमजोर होती दिल्ली की पकड़',850,260);for(let j=0;j<5;j++)oval(700+j*110,420+j*65,28+p*20,28+p*20,'#f3e2bbaa');break;
+case 12:for(let j=0;j<6;j++)horse(150+j*320+z*35,850+j%2*130,1.25,'bajirao');banner(300,750,'#d18a39');break;
+case 13:tree(200,1000,1.7);horse(1100+z*30,1040,2.1,'nizam');break;
+case 14:hall();portrait('nizam',960,4.1);inset('निजाम-उल-मुल्क',960,140);break;
+case 15:for(let j=0;j<5;j++)tent(220+j*370,780,.9);cannon(450,1010,1.4);person(1150,1040,2.3,'nizam',false,true);break;
+case 16:scrollClose('1714 • दक्कन का सूबेदार');break;
+case 17:mapFocus('दक्कन का विशाल क्षेत्र',1000,710);break;
+case 18:garden();desk();person(960,780,2,'nizam');for(let j=0;j<4;j++)person(250+j*460,1040,1.6,'scribe',false,true);paper(780,710,360,110);break;
+case 19:hall();person(960,850,2.5,'shah');person(680,1040,2.4,'nizam',false,true);person(1320,1040,2.4,'guard');inset('1722 • वजीर',960,140);break;
+case 20:hall();person(660,1050,3.6,'scribe',false,true);person(1150,1050,3.6,'guard',false,true,-1);rect(0,0,170,H,'#c69c72');break;
+case 21:hall();desk();person(440,1050,2.9,'nizam',false,true);person(1480,1050,2.9,'shah',false,true,-1);paper(780,690,360,130);break;
+case 22:city(true);for(let j=0;j<4;j++)horse(250+j*430+z*40,1000,1.15,j===1?'nizam':'guard');break;
+case 23:hall();portrait('shah',480,3.1);for(let j=0;j<4;j++)person(1000+j*220,1000,1.6,'scribe',false,true);break;
+case 24:mapFocus('दिल्ली और दक्कन',1000,710);line([[850,260],[1000,710]],'#b74d39',12);break;
+case 25:scrollClose('शाही आदेश');person(350,1050,2.8,'scribe',false,true);line([[580,720],[850,550+Math.sin(z*4)*25]],'#775237',9);break;
+case 26:city(true);portrait('mubariz',960,3.8);inset('मुबारिज खान',960,140);break;
+case 27:hall();portrait('mubariz',550,3.1);paper(1000,310,650,480);break;
+case 28:rect(0,0,960,H,'#d8e2c3');rect(960,0,960,H,'#d9c6b0');portrait('nizam',480,3.8);portrait('mubariz',1440,3.8);break;
+case 29:hall();portrait('shah',500,3);portrait('nizam',1420,3);inset('गलती किसकी?',960,140);break;
+case 30:rect(0,0,W,H,'#e6d0a5');txt('आपकी राय क्या है?',960,360,90);rect(520,490,880,150,'#fff2d6');txt('कमेंट में बताइए',960,590,65);break;
+case 31:city(true);person(960,1000,2.7,'mubariz',false,true);for(let j=0;j<6;j++)person(150+j*320,1040,1.3,'guard');break;
+case 32:garden();person(960,980,2.5,'nizam',false,true);for(let j=0;j<6;j++)person(160+j*320,1050,1.4,'civil',false,true);break;
+case 33:horse(1150,1040,2.2,'bajirao');banner(400,1000,'#d78a3b');inset('पेशवा बाजीराव',960,130);break;
+case 34:hall();desk();paper(640,600,650,210);person(540,1050,2.6,'scribe',false,true);person(1480,1040,2.5,'nizam');break;
+case 35:portrait('mubariz',1320,3.5);paper(250,330,650,490);seal(760,730);break;
+case 36:for(let j=0;j<12;j++)tent(100+j%6*330,650+Math.floor(j/6)*220,.85);elephant(1450,1040,1.1);break;
+case 37:cannon(400,980,1.6);horse(1400,1040,1.6,'guard');for(let j=0;j<3;j++)person(700+j*170,1020,1.7,'guard',false,true);break;
+case 38:for(let j=0;j<6;j++)building(100+j*300,800,230,160+j%3*40,j%3);tree(260,1030,1.6);crowd(9);break;
+case 39:fieldRows(27,'guard');for(let j=0;j<7;j++)horse(160+j*260,980,1,'mubariz',-1);break;
+case 40:flagClose(350,1040,'#397e69');flagClose(1130,1040,'#a64c43');inset('निजाम',500,180);inset('दिल्ली',1400,180);break;
+case 41:for(let j=0;j<5;j++)horse(150+j*360+z*45,900+j%2*120,1.5,'guard');for(let j=0;j<12;j++)oval((r(j)*W+z*30)%W,900+r(j+20)*140,100,30,'#d6bb8455');break;
+case 42:for(let j=0;j<4;j++)person(300+j*440,1060,3.2,j%2?'guard':'mubariz',false,true);break;
+case 43:portrait('guard',540,4.1);portrait('mubariz',1400,4.1);break;
+case 44:mapFocus('दक्कन की सत्ता',1000,710);break;
+case 45:c.save();c.translate(950,950);c.rotate(.3+p*1.1);flagClose(0,0,'#a64c43');c.restore();for(let j=0;j<4;j++)person(200+j*480,1020,1.2,'guard');break;
+case 46:for(let j=0;j<6;j++)horse(170+j*300-z*35,850+j%2*120,.95,'mubariz',-1);cannon(1500,1050,1.2);break;
+case 47:horse(960,1040,2.4,'nizam');for(let j=0;j<3;j++)tent(180+j*750,760,.65);break;
+case 48:city();crowd(10);elephant(960,1040,1.25);break;
+case 49:city(true);for(let j=0;j<4;j++)person(650+j*200,990,1.4,'guard');break;
+case 50:hall();person(540,1050,3,'nizam',false,true);person(1380,1050,3,'guard',false,true,-1);oval(960,630,55,55,'#b68b40');oval(960,630,30,30,'#f0d4a4');line([[1000,660],[1130,760]],'#b68b40',20);break;
+case 51:city();building(520,920,880,510,1);for(let j=0;j<4;j++)tree(120+j*550,1030,1.1);break;
+case 52:hall();desk();person(960,800,2.4,'shah');paper(690,690,540,140);person(330,1040,2,'guard');person(1590,1040,2,'scribe');break;
+case 53:scrollClose('शाही स्वीकृति');break;
+case 54:rect(0,0,W,H,'#e4cda4');oval(960,540,370,470,'#c29b65');portrait('nizam',960,3.7);inset('आसफ जाह',960,130);break;
+case 55:rect(0,0,960,H,'#e5c3a6');rect(960,0,960,H,'#c6d7b3');portrait('shah',480,3.3);portrait('nizam',1440,3.3);inset('मजबूरी या समझदारी?',960,150);break;
+case 56:hall();portrait('nizam',1200,3);paper(180,360,650,470);seal(650,700);break;
+case 57:mapFocus('सत्ता का बदलता केंद्र',1000,710);oval(850+(1000-850)*p,260+450*p,28,28,'#b14a36');break;
+case 58:mapFocus('आसफ जाही राज्य',1000,710);txt('1724',350,850,100);break;
+case 59:city();for(let j=0;j<5;j++){let x=90+j*390;rect(x,780,250,130,'#a87b4d');poly([[x-20,780],[x+270,780],[x+240,670],[x+10,670]],['#b95d47','#e1b951','#548c87'][j%3]);for(let a=0;a<8;a++)oval(x+20+a*28,805,12,12,'#e5aa43')}crowd(10);break;
+case 60:for(let j=0;j<4;j++)building(120+j*450,850,320,240,j);rect(600,260,720,160,'#e8d3a6');txt(p<.45?'शकरखेड़ा':'फतेहखेड़ा',960,365,76);break;
+case 61:rect(0,0,W,H,'#f2dfb4');line([[220,550],[1700,550]],'#89603e',8);for(let j=0;j<4;j++){let x=220+j*490;oval(x,550,20,20,'#a24a39');txt(['1724','1800','1900','1948'][j],x,470,60)}oval(220+p*1480,550,30,30,'#d5a34d');break;
+case 62:tree(100,1040,2);for(let j=0;j<4;j++)building(700+j*280,730,220,150,j);poly([[850,740],[1040,740],[1450,1080],[400,1080]],'#e9cda0');person(1050,1020,1.1,'civil',true);break;
+case 63:rect(0,0,W,H,'#b38b61');paper(300,180,650,730);paper(970,180,650,730);txt('शकरखेड़ा • 1724',960,1000,65);break;
+case 64:city();rect(320,220,1280,560,'#f7e5c5');txt('इतिहास की अनसुनी कहानियां',960,400,72);rect(680,510,560,130,'#a7463b');txt('SUBSCRIBE',960,595,60,'#fff5df');break;
+default:throw Error('Missing scene '+i);
+}
+return;
+
 }
